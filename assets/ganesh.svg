@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 140" width="960" height="280" role="img" aria-labelledby="title desc">
+<title id="title">SVS Ganesh · Backend development and data science</title>
+<desc id="desc">A passenger train crosses a river at sunset beneath a violet sky.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#191644"/><stop offset=".35" stop-color="#664ba7"/><stop offset=".69" stop-color="#e47698"/><stop offset="1" stop-color="#ffb56c"/></linearGradient>
+  <linearGradient id="water" x2="0" y2="1"><stop stop-color="#ef8491"/><stop offset=".4" stop-color="#905c9c"/><stop offset="1" stop-color="#27285b"/></linearGradient>
+  <linearGradient id="shade"><stop stop-color="#0c112a"/><stop offset=".30" stop-color="#101433" stop-opacity=".97"/><stop offset=".65" stop-color="#171641" stop-opacity="0"/></linearGradient>
+  <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#fff6b3"/><stop offset="1" stop-color="#ffb86c"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#ffb765" stop-opacity=".8"/><stop offset="1" stop-color="#ff805b" stop-opacity="0"/></radialGradient>
+  <clipPath id="frame"><rect width="480" height="140" rx="6"/></clipPath>
+  <g id="coach"><path fill="#1a183d" d="M0 1h2V0h28v1h2v7H0zM3 8h5v1H3zm21 0h5v1h-5z"/><path fill="#ffa883" d="M2 0h28v1H2z"/><path fill="#ffdd97" d="M2 3h2v3H2zm4 0h3v2H6zm4 0h3v2h-3zm4 0h3v2h-3zm4 0h3v2h-3zm4 0h3v2h-3zm5 0h2v3h-2z"/></g>
+  <g id="palm" fill="#10132e"><path d="M0 0h5v-11H4v-10H3v-8H1v-6h-2v-6h-3v9h1v7h1v8h1v9h1z"/><path id="leaf" d="M-3-37v-4h3v-2h3v-1h7v1h4v2h3v2h2v3h2v4h1v5h-2v-3h-2v-3h-2v-2h-2v2h-1v-4h-2v-1H9v2H8v-3H5v-1H2v1h-3v2z"/><use href="#leaf" transform="rotate(40 -3 -39)"/><use href="#leaf" transform="rotate(-39 -3 -39) scale(.83 1)"/><g transform="translate(-6) scale(-1 1)"><use href="#leaf"/><use href="#leaf" transform="rotate(48 -3 -39)"/><use href="#leaf" transform="rotate(-33 -3 -39)"/></g></g>
+  <g id="span" fill="#171633"><path d="M-1 115h5v2h-5zM0 100h4v4H3v12H0v-12h-1v-4zm4 0h23v1H4zm0 1h2v2h2v2h2v2h2v2h2v2h-3v-2H9v-2H7v-2H5v-2H4zm22 0h-2v2h-2v2h-2v2h-2v2h-2v2h3v-2h2v-2h2v-2h2v-2h1z"/></g>
+  <style>
+    .spark{animation:blink 3s ease-in-out infinite alternate}
+    .train{animation:cross 26s linear infinite;animation-delay:-12s}
+    @keyframes blink{to{opacity:.3}}
+    @keyframes cross{from{transform:translateX(495px)}to{transform:translateX(-12px)}}
+    @media (prefers-reduced-motion:reduce){.spark,.train{animation:none}}
+  </style>
+</defs>
+<g clip-path="url(#frame)">
+<g shape-rendering="crispEdges">
+<path fill="url(#sky)" d="M0 0h480v98H0z"/>
+<circle cx="364" cy="65" r="83" fill="url(#halo)"/>
+<circle cx="364" cy="65" r="30" fill="url(#sun)"/>
+<path fill="#ffd694" opacity=".56" d="M266 55h26v-2h6v-2h10v2h5v1h4v2h22v1h-73zm112-7h31v-2h7v-3h5v-2h16v4h6v1h17v3h-82zM312 69h42v1h-42zm75-13h36v1h-36z"/>
+<path fill="#ea91bd" opacity=".5" d="M208 42h32v-2h12v-3h5v-2h13v2h9v3h6v2h21v1h-98zM379 29h20v-2h9v-2h5v-1h9v2h6v2h11v2h-60zM320 36h13v1h-13z"/>
+<path fill="#fff6dc" opacity=".72" d="M190 19h1v1h-1zM265 5h1v1h-1zM470 14h1v1h-1zM263 5h1v1h-1zM448 6h1v1h-1zM261 4h1v1h-1zM219 21h1v1h-1zM432 4h1v1h-1zM344 7h1v1h-1zM323 11h1v1h-1zM257 2h1v1h-1zM475 34h1v1h-1zM353 23h1v1h-1zM288 6h1v1h-1zM290 12h1v1h-1zM205 5h1v1h-1zM320 4h1v1h-1zM208 26h1v1h-1zM215 21h1v1h-1zM391 6h1v1h-1zM475 7h1v1h-1zM304 16h1v1h-1zM241 31h1v1h-1zM217 2h1v1h-1zM372 6h1v1h-1zM335 4h1v1h-1zM472 14h1v1h-1zM266 29h1v1h-1zM323 20h1v1h-1zM324 16h1v1h-1zM417 30h1v1h-1zM350 21h1v1h-1zM278 6h1v1h-1zM318 18h1v1h-1zM208 12h1v1h-1zM192 14h1v1h-1zM318 7h1v1h-1zM312 7h1v1h-1zM259 13h1v1h-1zM458 2h1v1h-1zM425 5h1v1h-1zM304 6h1v1h-1zM302 4h1v1h-1zM286 6h1v1h-1zM280 7h1v1h-1zM271 10h1v1h-1zM379 20h1v1h-1zM226 5h1v1h-1zM275 9h1v1h-1zM398 15h1v1h-1zM330 6h1v1h-1zM301 9h1v1h-1zM282 3h1v1h-1zM399 2h1v1h-1zM290 6h1v1h-1zM439 41h1v1h-1zM418 7h1v1h-1zM246 33h1v1h-1zM472 11h1v1h-1zM383 6h1v1h-1zM385 45h1v1h-1zM227 2h1v1h-1zM345 5h1v1h-1zM234 10h1v1h-1zM252 13h1v1h-1zM308 26h1v1h-1z"/>
+<g class="spark"><path fill="#fff3c7" d="M308 16h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/><path fill="#fff3c7" d="M391 7h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/><path fill="#fff3c7" d="M239 25h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/><path fill="#fff3c7" d="M446 20h1v2h2v1h-2v2h-1v-2h-2v-1h2z"/></g>
+<path fill="#422551" d="M324 43h2v1h2v1h1v-1h2v-1h2v1h-2v1h-1v1h-3v-1h-1v-1h-2zM316 48h2v1h2v-1h2v1h-2v1h-2v-1h-2zm20-9h2v1h2v-1h2v1h-2v1h-2v-1h-2z"/>
+<path fill="#a35589" d="M155 98H155V50H158V50H161V51H164V51H167V51H170V50H173V52H176V51H179V52H182V52H185V52H188V52H191V52H194V53H197V53H200V53H203V53H206V53H209V54H212V54H215V53H218V55H221V54H224V54H227V55H230V56H233V56H236V56H239V55H242V56H245V57H248V59H251V60H254V61H257V64H260V65H263V67H266V67H269V68H272V71H275V71H278V73H281V73H284V76H287V77H290V79H291V79H294V78H297V77H300V74H303V73H306V72H309V69H312V68H315V67H318V66H321V64H323V63H326V65H329V67H332V70H335V71H338V74H341V76H344V79H346V79H349V77H352V77H355V78H357V77H360V77H363V79H366V82H369V83H370V83H373V81H376V78H379V78H382V76H385V74H388V72H391V70H392V68H395V70H398V70H401V72H404V73H407V74H410V73H413V71H416V68H419V67H422V66H425V64H428V62H431V61H434V59H437V56H440V54H443V53H445V51H448V53H451V54H454V56H457V56H460V58H463V58H466V59H469V61H472V62H475V63H478V65H480V98Z"/>
+<path fill="#663e83" d="M158 98H158V42H161V43H164V44H167V45H170V46H173V46H176V45H179V48H182V47H185V47H188V48H191V49H194V49H197V50H200V51H203V51H206V51H209V53H212V54H215V53H218V55H221V55H224V55H227V56H230V57H233V57H236V58H239V58H242V59H245V60H248V59H251V60H254V61H257V62H260V62H263V63H266V63H269V64H270V64H273V66H276V68H279V70H282V72H285V73H288V75H291V77H294V79H295V80H298V80H301V80H304V79H307V78H310V77H313V76H316V77H319V76H322V75H325V75H328V74H329V74H332V75H335V77H338V79H341V82H344V83H347V85H350V87H353V88H356V90H359V90H362V89H365V88H368V89H370V88H373V86H376V85H379V85H382V83H385V83H388V82H391V81H394V79H395V79H398V79H401V80H404V81H406V82H409V80H412V77H415V75H418V73H421V71H424V70H427V68H430V66H433V65H436V62H438V61H441V62H444V61H447V62H450V62H453V63H456V63H459V63H462V63H465V65H468V64H471V64H474V64H477V64H480V98Z"/>
+<path fill="#39306b" d="M168 98H168V39H171V40H174V42H177V43H180V42H183V43H186V43H189V44H192V45H195V47H198V48H201V48H204V49H207V50H210V49H213V52H216V51H219V53H222V53H225V53H228V53H231V55H234V56H237V56H240V57H243V59H246V59H249V60H252V61H255V61H258V61H260V61H263V63H266V66H269V66H272V69H275V70H278V71H281V73H284V73H287V75H290V76H293V79H296V79H299V82H302V81H305V84H308V86H311V86H314V86H317V87H320V86H323V86H326V86H327V86H330V88H333V90H336V91H339V91H342V92H345V94H348V94H351V95H352V97H355V96H358V95H361V96H364V95H367V95H370V97H373V95H376V95H379V96H382V96H385V95H388V95H389V95H392V94H395V92H398V92H401V90H404V89H407V88H410V86H411V87H414V85H417V85H420V82H423V83H426V81H429V81H431V80H434V77H437V75H440V73H443V70H446V67H449V65H452V61H455V59H458V59H461V58H464V58H467V57H470V55H473V56H476V55H479V55H480V98Z"/>
+<path fill="url(#water)" d="M0 95h480v45H0z"/>
+<path fill="#ffc37b" opacity=".81" d="M352 95h15v1h-16zM351 96h16v1h-16zM358 97h13v1h-16zM364 98h22v1h-16zM351 99h5v1h-16zM365 100h18v1h-16zM357 101h10v1h-16zM358 102h19v1h-16zM365 103h22v1h-16zM352 104h15v1h-16zM368 105h6v1h-16zM356 106h10v1h-16zM353 107h12v1h-16zM351 108h16v1h-16zM349 109h20v1h-16zM349 110h13v1h-16zM364 111h20v1h-16zM350 112h11v1h-16zM348 113h17v1h-16zM350 114h5v1h-16zM353 115h8v1h-16zM369 116h4v1h-16zM348 117h11v1h-16zM354 118h19v1h-16zM357 119h16v1h-16zM350 120h7v1h-16zM370 121h20v1h-16zM368 122h12v1h-16z"/>
+<path fill="#ffacc0" opacity=".52" d="M385 96h7v1h-9zM404 97h4v1h-9zM353 98h10v1h-9zM379 99h5v1h-9zM344 100h10v1h-9zM279 101h8v1h-9zM422 102h10v1h-9zM368 103h13v1h-9zM405 104h7v1h-9zM310 105h9v1h-9zM418 106h2v1h-9zM318 107h9v1h-9zM405 108h7v1h-9zM393 109h11v1h-9zM451 110h13v1h-9zM432 111h7v1h-9zM410 112h6v1h-9zM401 113h4v1h-9zM279 114h10v1h-9zM350 115h14v1h-9zM331 116h10v1h-9zM424 117h9v1h-9zM423 118h11v1h-9zM368 119h3v1h-9zM443 120h8v1h-9zM381 121h11v1h-9zM350 122h3v1h-9zM313 123h13v1h-9zM427 124h10v1h-9zM296 125h2v1h-9zM316 126h11v1h-9zM281 127h10v1h-9zM398 128h8v1h-9zM366 129h11v1h-9zM349 130h9v1h-9zM281 131h11v1h-9zM441 132h9v1h-9zM450 96h11v1h-9z"/>
+<path fill="#14142f" d="M175 97h305v4H175z"/>
+<use href="#span" x="217"/><use href="#span" x="244"/><use href="#span" x="271"/><use href="#span" x="298"/><use href="#span" x="325"/><use href="#span" x="352"/><use href="#span" x="379"/><use href="#span" x="406"/><use href="#span" x="433"/>
+<g class="train"><g transform="translate(-261 0)">
+<path fill="#201738" d="M237 96v-4h2v-3h2v-1h19v9h-23z"/><path fill="#ffd496" d="M239 92h2v-2h4v2zm7-2h2v2h-2zm-10 4h3v1h-3z"/>
+<use href="#coach" x="261" y="88"/><use href="#coach" x="294" y="88"/><use href="#coach" x="327" y="88"/><use href="#coach" x="360" y="88"/><use href="#coach" x="393" y="88"/><use href="#coach" x="426" y="88"/></g></g>
+<path fill="#151633" d="M0 80h239v9h25v8h13v5h10v3h14v4h14v3h-40v5h48v4h12v3h7v2h-29v4h-32v10H0zM480 80h-22v11h-11v4h-9v6h-6v4h-7v3h-7v4h-12v2h23v4h-17v3h-8v2h-8v3h-8v2h-11v3h-11v9h114z"/>
+<use href="#palm" transform="translate(449 105) scale(.94)"/><use href="#palm" transform="translate(460 100) scale(-1.36 1.36)"/><use href="#palm" transform="translate(276 105) scale(-.65 .65)"/>
+<path fill="#0d1027" d="M0 102h238v6h15v5h7v4h13v5h21v5h12v3h14v3h13v4h16v3H0zM480 96h-9v6h-8v5h-7v3h-8v3h-7v6h-8v3h-11v5h-8v4h-11v2h-9v4h-17v3h103z"/>
+</g>
+<rect width="480" height="140" fill="url(#shade)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<path fill="#ffb184" d="M25 26h2v2h2v2h-2v2h-2v-2h2v-2h-2zm5 5h5v1h-5z"/>
+<text x="40" y="32" font-family="monospace" font-size="8" font-weight="bold" letter-spacing="1.4" fill="#ffc69f">GANI077</text>
+<text x="23" y="80" font-size="38" font-weight="bold" letter-spacing="-1.8" fill="#fffbf6">SVS Ganesh<tspan fill="#ffad7a">.</tspan></text>
+<text x="26" y="105" font-size="12" font-weight="500" letter-spacing=".35" fill="#e3e0ff">Backend development <tspan fill="#ffad7a">/</tspan> Data science</text>
+</g>
+</g>
+</svg>

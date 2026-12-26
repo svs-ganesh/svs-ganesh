@@ -1,29 +1,83 @@
-<h1 align="center">Hi 👋, I'm SVS GANESH</h1>
-<h3 align="center">DataScience student at PEC'27</h3>
+<a href="https://gani077.github.io/My_Portfolio/"><img src="./assets/ganesh.svg" width="100%" alt="SVS Ganesh · Backend development and data science · Visit my portfolio"></a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gani077&label=Profile%20views&color=0e75b6&style=flat" alt="gani077" /> </p>
-
-- 🔭 I’m currently working on **A site to connect people with similar interests**
-
-- 🌱 I’m currently learning **SQL, Python**
-
-- 📫 How to reach me **svsganesh077@gmail.com**
-
-- ⚡ Fun fact **People don't know what I'm capable of........Even I don't**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/svs ganesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="svs ganesh" height="30" width="40" /></a>
-<a href="https://instagram.com/dioscuri_07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="dioscuri_07" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/@24a35a4429" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="@24a35a4429" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/24a35a4429" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="24a35a4429" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://gani077.github.io/My_Portfolio/"><b>Portfolio</b></a> ·
+  <a href="https://gani077.github.io/My_Portfolio/assets/Sunnam_Ganesh_SDE_Resume.pdf"><b>Résumé</b></a> ·
+  <a href="https://www.linkedin.com/in/svsganesh/"><b>LinkedIn</b></a> ·
+  <a href="mailto:svsganesh077@gmail.com"><b>Email</b></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> </p>
+I'm **Ganesh**, a computer science student specializing in data science at **Pragati Engineering College** in Andhra Pradesh, India. I graduate in **2027** and I'm looking for backend and full-stack roles.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gani077&show_icons=true&locale=en&layout=compact" alt="gani077" /></p>
+I work with **Java, Python and SQL**. I like figuring out the details people notice when an app gets them wrong, like a missing paisa on a split bill or a transfer that goes through twice.
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gani077&show_icons=true&locale=en" alt="gani077" /></p>
+## Projects
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gani077&" alt="gani077" /></p>
+<img align="left" width="44" height="44" src="./assets/travel.svg" alt="">
+
+**[Smart Travel Planner](https://github.com/Gani077/Smart-Travel-Planner)** · [Demo](https://smart-travel-planner-sigma-murex.vercel.app/)  
+Plan a trip, split each bill among the people who shared it, and see who owes whom.
+
+<details>
+<summary>How do three friends split ₹100?</summary>
+
+Three shares of ₹33.33 leave one paisa unassigned. I split the bill in integer paise and give the remainder to the first traveller by ID. The same group always gets the same split, even if you select people in a different order.
+
+**₹33.34 + ₹33.33 + ₹33.33 = ₹100.00**
+
+Select **Try the Goa demo** to explore a trip with a ₹10,000 budget.
+
+[Read the Java split function](https://github.com/Gani077/Smart-Travel-Planner/blob/c3eb9bdfedc28974e11bf386e6f6dbfc0724d018/backend/src/main/java/in/travel/planner/Money.java#L9-L28) · Spring Boot, React, MySQL
+
+</details>
+
+<img align="left" width="44" height="44" src="./assets/bank.svg" alt="">
+
+**[SmartBank](https://github.com/Gani077/SmartBank)** · [Demo](https://smartbank-gve7.onrender.com/)  
+A banking simulator with fictional accounts, transfers and an admin dashboard.
+
+<details>
+<summary>What if a transfer succeeds but the response gets lost?</summary>
+
+In SmartBank, each transfer has a request key. When the same user retries with that key and identical details, the API returns the original receipt. Change the amount and reuse the key, and the API returns `409 Conflict`.
+
+[See the retry check](https://github.com/Gani077/SmartBank/blob/32e9aeb350f9217bbbf48bd19cdd36cd8c95c59d/backend/src/main/java/com/smartbank/service/BankingService.java#L64-L71) · Java, Spring Boot, PostgreSQL
+
+</details>
+
+<img align="left" width="44" height="44" src="./assets/resume.svg" alt="">
+
+**[AI Resume Analyzer](https://github.com/Gani077/AI-Resume-Analyzer)** · [Demo](https://ai-resume-analyzer-jfrn.onrender.com/)  
+Compare a résumé with a job posting and see which skills match, with a breakdown of the score.
+
+<details>
+<summary>Does repeating “Python” ten times improve keyword coverage?</summary>
+
+Once “Python” matches a selected keyword, extra mentions add nothing to coverage. I use TF-IDF to select up to 20 terms from the posting, then count how many distinct terms appear in the résumé. You can see the breakdown in this [sample report](https://github.com/Gani077/AI-Resume-Analyzer/blob/main/docs/report.pdf).
+
+[Explore the scoring code](https://github.com/Gani077/AI-Resume-Analyzer/blob/c910459391148d86632b4cebb1edbd08d440c889/analyzer.py#L48-L66) · Python, Flask, scikit-learn
+
+</details>
+
+<img align="left" width="44" height="44" src="./assets/farm.svg" alt="">
+
+**[AI Farming Assistant](https://github.com/Gani077/AI-Farming-Assistant)** · [Demo](https://ai-farming-assistant-ard2.onrender.com/)  
+Check local weather, explore crop options and track spending through the growing season.
+
+<details>
+<summary>How can a farmer compare spending across seasons?</summary>
+
+I group expenses by Kharif, Rabi and Zaid. The seasonal report shows each subtotal alongside the overall spend, so a farmer can compare seasons without adding up individual entries.
+
+[See how the report groups expenses](https://github.com/Gani077/AI-Farming-Assistant/blob/1e982a5fd7771162cc8dcbfbf47789531387ac0b/app/routes.py#L2229-L2242) · Python, Flask, SQLAlchemy
+
+</details>
+
+<sub>Some demos may take a minute to wake up. Use fictional data when trying them.</sub>
+
+## More of my work
+
+- **[Mileage prediction](https://github.com/Gani077/YBI_PY_Project)** · I used linear regression to estimate fuel economy from four vehicle features. The mean absolute error on the test set was **3.33 mpg**.
+- **[Railway reservation system](https://github.com/Gani077/Railway-Reservation-System)** · A Python desktop app for finding trains, booking tickets and cancelling by PNR. It inspired the train in my banner.
+
+**Coding profiles** · [LeetCode](https://leetcode.com/24A35A4429) · [HackerRank](https://www.hackerrank.com/profile/24A35A4429) · [CodeChef](https://www.codechef.com/users/svsganesh_29) · [Codeforces](https://codeforces.com/profile/svsganesh077)
