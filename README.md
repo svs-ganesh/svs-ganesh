@@ -1,8 +1,8 @@
-<a href="https://gani077.github.io/My_Portfolio/"><img src="./assets/ganesh.svg" width="100%" alt="SVS Ganesh · Backend development and data science · Visit my portfolio"></a>
+<a href="https://svs-ganesh.github.io/My_Portfolio/"><img src="./assets/ganesh.svg" width="100%" alt="SVS Ganesh · Backend development and data science · Visit my portfolio"></a>
 
 <p align="center">
-  <a href="https://gani077.github.io/My_Portfolio/"><b>Portfolio</b></a> ·
-  <a href="https://gani077.github.io/My_Portfolio/assets/Sunnam_Ganesh_SDE_Resume.pdf"><b>Résumé</b></a> ·
+  <a href="https://svs-ganesh.github.io/My_Portfolio/"><b>Portfolio</b></a> ·
+  <a href="https://svs-ganesh.github.io/My_Portfolio/assets/Sunnam_Ganesh_SDE_Resume.pdf"><b>Résumé</b></a> ·
   <a href="https://www.linkedin.com/in/svsganesh/"><b>LinkedIn</b></a> ·
   <a href="mailto:svsganesh077@gmail.com"><b>Email</b></a>
 </p>
@@ -15,7 +15,7 @@ I work with **Java, Python and SQL**. I like figuring out the details people not
 
 <img align="left" width="44" height="44" src="./assets/travel.svg" alt="">
 
-**[Smart Travel Planner](https://github.com/Gani077/Smart-Travel-Planner)** · [Demo](https://smart-travel-planner-sigma-murex.vercel.app/)  
+**[Smart Travel Planner](https://github.com/svs-ganesh/Smart-Travel-Planner)** · [Demo](https://smart-travel-planner-sigma-murex.vercel.app/)  
 Plan a trip, split each bill among the people who shared it, and see who owes whom.
 
 <details>
@@ -27,13 +27,13 @@ Three shares of ₹33.33 leave one paisa unassigned. I split the bill in integer
 
 Select **Try the Goa demo** to explore a trip with a ₹10,000 budget.
 
-[Read the Java split function](https://github.com/Gani077/Smart-Travel-Planner/blob/c3eb9bdfedc28974e11bf386e6f6dbfc0724d018/backend/src/main/java/in/travel/planner/Money.java#L9-L28) · Spring Boot, React, MySQL
+[Read the Java split function](https://github.com/svs-ganesh/Smart-Travel-Planner/blob/c3eb9bdfedc28974e11bf386e6f6dbfc0724d018/backend/src/main/java/in/travel/planner/Money.java#L9-L28) · Spring Boot, React, MySQL
 
 </details>
 
 <img align="left" width="44" height="44" src="./assets/bank.svg" alt="">
 
-**[SmartBank](https://github.com/Gani077/SmartBank)** · [Demo](https://smartbank-gve7.onrender.com/)  
+**[SmartBank](https://github.com/svs-ganesh/SmartBank)** · [Demo](https://smartbank-gve7.onrender.com/)  
 A banking simulator with fictional accounts, transfers and an admin dashboard.
 
 <details>
@@ -41,27 +41,27 @@ A banking simulator with fictional accounts, transfers and an admin dashboard.
 
 In SmartBank, each transfer has a request key. When the same user retries with that key and identical details, the API returns the original receipt. Change the amount and reuse the key, and the API returns `409 Conflict`.
 
-[See the retry check](https://github.com/Gani077/SmartBank/blob/32e9aeb350f9217bbbf48bd19cdd36cd8c95c59d/backend/src/main/java/com/smartbank/service/BankingService.java#L64-L71) · Java, Spring Boot, PostgreSQL
+[See the retry check](https://github.com/svs-ganesh/SmartBank/blob/32e9aeb350f9217bbbf48bd19cdd36cd8c95c59d/backend/src/main/java/com/smartbank/service/BankingService.java#L64-L71) · Java, Spring Boot, PostgreSQL
 
 </details>
 
 <img align="left" width="44" height="44" src="./assets/resume.svg" alt="">
 
-**[AI Resume Analyzer](https://github.com/Gani077/AI-Resume-Analyzer)** · [Demo](https://ai-resume-analyzer-jfrn.onrender.com/)  
+**[AI Resume Analyzer](https://github.com/svs-ganesh/AI-Resume-Analyzer)** · [Demo](https://ai-resume-analyzer-jfrn.onrender.com/)  
 Compare a résumé with a job posting and see which skills match, with a breakdown of the score.
 
 <details>
 <summary>Does repeating “Python” ten times improve keyword coverage?</summary>
 
-Once “Python” matches a selected keyword, extra mentions add nothing to coverage. I use TF-IDF to select up to 20 terms from the posting, then count how many distinct terms appear in the résumé. You can see the breakdown in this [sample report](https://github.com/Gani077/AI-Resume-Analyzer/blob/main/docs/report.pdf).
+Once “Python” matches a selected keyword, extra mentions add nothing to coverage. I use TF-IDF to select up to 20 terms from the posting, then count how many distinct terms appear in the résumé. You can see the breakdown in this [sample report](https://github.com/svs-ganesh/AI-Resume-Analyzer/blob/main/docs/report.pdf).
 
-[Explore the scoring code](https://github.com/Gani077/AI-Resume-Analyzer/blob/c910459391148d86632b4cebb1edbd08d440c889/analyzer.py#L48-L66) · Python, Flask, scikit-learn
+[Explore the scoring code](https://github.com/svs-ganesh/AI-Resume-Analyzer/blob/c910459391148d86632b4cebb1edbd08d440c889/analyzer.py#L48-L66) · Python, Flask, scikit-learn
 
 </details>
 
 <img align="left" width="44" height="44" src="./assets/farm.svg" alt="">
 
-**[AI Farming Assistant](https://github.com/Gani077/AI-Farming-Assistant)** · [Demo](https://ai-farming-assistant-ard2.onrender.com/)  
+**[AI Farming Assistant](https://github.com/svs-ganesh/AI-Farming-Assistant)** · [Demo](https://ai-farming-assistant-ard2.onrender.com/)  
 Check local weather, explore crop options and track spending through the growing season.
 
 <details>
@@ -69,7 +69,7 @@ Check local weather, explore crop options and track spending through the growing
 
 I group expenses by Kharif, Rabi and Zaid. The seasonal report shows each subtotal alongside the overall spend, so a farmer can compare seasons without adding up individual entries.
 
-[See how the report groups expenses](https://github.com/Gani077/AI-Farming-Assistant/blob/1e982a5fd7771162cc8dcbfbf47789531387ac0b/app/routes.py#L2229-L2242) · Python, Flask, SQLAlchemy
+[See how the report groups expenses](https://github.com/svs-ganesh/AI-Farming-Assistant/blob/1e982a5fd7771162cc8dcbfbf47789531387ac0b/app/routes.py#L2229-L2242) · Python, Flask, SQLAlchemy
 
 </details>
 
@@ -77,7 +77,7 @@ I group expenses by Kharif, Rabi and Zaid. The seasonal report shows each subtot
 
 ## More of my work
 
-- **[Mileage prediction](https://github.com/Gani077/YBI_PY_Project)** · I used linear regression to estimate fuel economy from four vehicle features. The mean absolute error on the test set was **3.33 mpg**.
-- **[Railway reservation system](https://github.com/Gani077/Railway-Reservation-System)** · A Python desktop app for finding trains, booking tickets and cancelling by PNR. It inspired the train in my banner.
+- **[Mileage prediction](https://github.com/svs-ganesh/YBI_PY_Project)** · I used linear regression to estimate fuel economy from four vehicle features. The mean absolute error on the test set was **3.33 mpg**.
+- **[Railway reservation system](https://github.com/svs-ganesh/Railway-Reservation-System)** · A Python desktop app for finding trains, booking tickets and cancelling by PNR. It inspired the train in my banner.
 
 **Coding profiles** · [LeetCode](https://leetcode.com/24A35A4429) · [HackerRank](https://www.hackerrank.com/profile/24A35A4429) · [CodeChef](https://www.codechef.com/users/svsganesh_29) · [Codeforces](https://codeforces.com/profile/svsganesh077)
