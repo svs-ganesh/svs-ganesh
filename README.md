@@ -4,7 +4,7 @@
   <a href="https://svs-ganesh.github.io/My_Portfolio/"><b>Portfolio</b></a> ·
   <a href="https://svs-ganesh.github.io/My_Portfolio/assets/Sunnam_Ganesh_SDE_Resume.pdf"><b>Résumé</b></a> ·
   <a href="https://www.linkedin.com/in/svsganesh/"><b>LinkedIn</b></a> ·
-  <a href="mailto:svsganesh077@gmail.com"><b>Email</b></a>
+  <a href="mailto:sunnamvsganesh@gmail.com"><b>Email</b></a>
 </p>
 
 I'm **Ganesh**, a computer science student specializing in data science at **Pragati Engineering College** in Andhra Pradesh, India. I graduate in **2027** and I'm looking for backend and full-stack roles.
